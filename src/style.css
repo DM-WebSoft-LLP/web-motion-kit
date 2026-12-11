@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: #07070b;
+  }
+  ::selection {
+    background: #7c6cff;
+    color: #07070b;
+  }
+  /* Respect reduced-motion: the JS also checks this and skips animation. */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@layer components {
+  /* Animated gradient mesh background */
+  .mesh {
+    position: absolute;
+    inset: -20%;
+    z-index: 0;
+    background:
+      radial-gradient(42rem 42rem at 18% 22%, rgba(124, 108, 255, 0.28), transparent 60%),
+      radial-gradient(38rem 38rem at 82% 30%, rgba(54, 226, 196, 0.2), transparent 60%),
+      radial-gradient(40rem 40rem at 60% 85%, rgba(124, 108, 255, 0.18), transparent 60%);
+    filter: blur(14px);
+    animation: meshDrift 18s ease-in-out infinite alternate;
+  }
+  .mesh--soft {
+    opacity: 0.6;
+  }
+  @keyframes meshDrift {
+    0% {
+      transform: translate3d(-2%, -1%, 0) scale(1);
+    }
+    100% {
+      transform: translate3d(2%, 2%, 0) scale(1.08);
+    }
+  }
+
+  /* Marquee */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee__track {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    will-change: transform;
+  }
+  .marquee__track .dot {
+    color: #7c6cff;
+  }
+
+  /* Horizontal pinned cards */
+  .panel-card {
+    position: relative;
+    display: flex;
+    min-width: 78vw;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-right: 2rem;
+    padding: 3rem;
+    min-height: 60vh;
+    border: 1px solid #1d1d2b;
+    border-radius: 1.5rem;
+    background: linear-gradient(160deg, #0e0e16, #0b0b12);
+  }
+  @media (min-width: 768px) {
+    .panel-card {
+      min-width: 46vw;
+    }
+  }
+  .panel-card .num {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 0.9rem;
+    color: #7c6cff;
+    letter-spacing: 0.2em;
+  }
+  .panel-card h3 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 600;
+    line-height: 1.1;
+  }
+  .panel-card p {
+    max-width: 34rem;
+    color: #9a9ab0;
+  }
+
+  /* Feature cards */
+  .feature {
+    padding: 2rem;
+    border: 1px solid #1d1d2b;
+    border-radius: 1.25rem;
+    background: #0e0e16;
+    transform-style: preserve-3d;
+    transition: border-color 0.3s ease, background 0.3s ease;
+    will-change: transform;
+  }
+  .feature:hover {
+    border-color: rgba(124, 108, 255, 0.5);
+    background: #11111c;
+  }
+  .feature__icon {
+    display: inline-flex;
+    height: 3rem;
+    width: 3rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.9rem;
+    background: rgba(124, 108, 255, 0.12);
+    color: #a79bff;
+    font-size: 1.3rem;
+    margin-bottom: 1.25rem;
+  }
+  .feature h3 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  .feature p {
+    color: #9a9ab0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* Big-text line reveal */
+  .reveal-line {
+    display: block;
+    overflow: hidden;
+  }
+
+  .scroll-cue {
+    display: inline-block;
+    animation: cue 1.8s ease-in-out infinite;
+  }
+  @keyframes cue {
+    0%,
+    100% {
+      transform: translateY(0);
+      opacity: 0.5;
+    }
+    50% {
+      transform: translateY(6px);
+      opacity: 1;
+    }
+  }
+}

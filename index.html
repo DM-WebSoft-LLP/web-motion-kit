@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Motion Kit — animations that convert · by DMAI / DM WebSoft</title>
+    <meta
+      name="description"
+      content="A premium open-source web animation showcase and starter — TypeScript + Tailwind CSS + GSAP. Built by DMAI, the AI studio at DM WebSoft."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-ink text-white font-body antialiased overflow-x-hidden">
+    <!-- progress bar -->
+    <div id="progress" class="fixed top-0 left-0 z-50 h-[3px] w-full origin-left scale-x-0 bg-gradient-to-r from-accent to-accent2"></div>
+
+    <!-- nav -->
+    <header class="fixed inset-x-0 top-0 z-40">
+      <nav class="mx-auto flex max-w-content items-center justify-between px-6 py-5">
+        <a href="#top" class="font-display text-lg font-700 tracking-tight">
+          DM<span class="text-accent">AI</span>
+        </a>
+        <div class="hidden items-center gap-8 text-sm text-muted md:flex">
+          <a href="#work" class="transition hover:text-white">Capabilities</a>
+          <a href="#stats" class="transition hover:text-white">Impact</a>
+          <a href="#features" class="transition hover:text-white">Craft</a>
+        </div>
+        <a
+          href="#contact"
+          data-magnetic
+          class="rounded-full border border-line bg-white/5 px-5 py-2 text-sm font-500 backdrop-blur transition hover:border-accent hover:bg-accent/10"
+          >Start a project</a
+        >
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="relative flex min-h-screen items-center overflow-hidden">
+        <div class="mesh" aria-hidden="true"></div>
+        <div class="relative z-10 mx-auto w-full max-w-content px-6">
+          <p data-fade class="mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-panel/60 px-4 py-1.5 text-xs text-muted">
+            <span class="h-1.5 w-1.5 rounded-full bg-accent2"></span>
+            TypeScript · Tailwind · GSAP
+          </p>
+          <h1 class="font-display text-[clamp(2.6rem,8vw,6.5rem)] font-700 leading-[0.95] tracking-tight">
+            <span data-split class="block">We build web</span>
+            <span data-split class="block">experiences that</span>
+            <span data-split class="block text-accent">move.</span>
+          </h1>
+          <p data-fade class="mt-8 max-w-xl text-lg text-muted">
+            Motion-led interfaces that hold attention and convert. This page is open source —
+            fork the animations, or let us build yours.
+          </p>
+          <div data-fade class="mt-10 flex flex-wrap items-center gap-4">
+            <a href="#contact" data-magnetic class="rounded-full bg-accent px-7 py-3.5 font-500 text-ink transition hover:brightness-110">
+              Build with DM WebSoft
+            </a>
+            <a href="#work" class="rounded-full border border-line px-7 py-3.5 font-500 transition hover:border-white/40">
+              See the craft ↓
+            </a>
+          </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 text-xs uppercase tracking-[0.3em] text-muted">
+          <span class="scroll-cue">scroll</span>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="border-y border-line bg-panel/40 py-6">
+        <div class="marquee font-display text-2xl font-600 text-muted/70">
+          <div class="marquee__track">
+            <span>Landing pages</span><span class="dot">•</span><span>Scroll stories</span><span class="dot">•</span>
+            <span>Micro-interactions</span><span class="dot">•</span><span>Product tours</span><span class="dot">•</span>
+            <span>WebGL</span><span class="dot">•</span><span>Brand sites</span><span class="dot">•</span>
+            <span>Landing pages</span><span class="dot">•</span><span>Scroll stories</span><span class="dot">•</span>
+            <span>Micro-interactions</span><span class="dot">•</span><span>Product tours</span><span class="dot">•</span>
+            <span>WebGL</span><span class="dot">•</span><span>Brand sites</span><span class="dot">•</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section id="stats" class="mx-auto max-w-content px-6 py-28">
+        <div class="grid grid-cols-2 gap-10 md:grid-cols-4">
+          <div data-fade>
+            <div class="font-display text-5xl font-700 text-accent2"><span data-count="500">0</span>+</div>
+            <p class="mt-2 text-sm text-muted">Projects shipped</p>
+          </div>
+          <div data-fade>
+            <div class="font-display text-5xl font-700 text-accent2"><span data-count="10">0</span>+</div>
+            <p class="mt-2 text-sm text-muted">Years in the craft</p>
+          </div>
+          <div data-fade>
+            <div class="font-display text-5xl font-700 text-accent2"><span data-count="150">0</span>+</div>
+            <p class="mt-2 text-sm text-muted">Developers & designers</p>
+          </div>
+          <div data-fade>
+            <div class="font-display text-5xl font-700 text-accent2"><span data-count="60">0</span>fps</div>
+            <p class="mt-2 text-sm text-muted">Buttery animation</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- HORIZONTAL PINNED SCROLL -->
+      <section id="work" class="relative">
+        <div data-horizontal class="flex">
+          <div class="panel-card">
+            <span class="num">01</span>
+            <h3>Scroll-driven storytelling</h3>
+            <p>Pin, scrub and reveal — turn a long page into a guided narrative that earns the next scroll.</p>
+          </div>
+          <div class="panel-card">
+            <span class="num">02</span>
+            <h3>Micro-interactions</h3>
+            <p>Magnetic buttons, hover tilts and state transitions that make an interface feel alive and intentional.</p>
+          </div>
+          <div class="panel-card">
+            <span class="num">03</span>
+            <h3>Performance-first motion</h3>
+            <p>GPU-friendly transforms and GSAP timelines — rich animation that still hits 60fps on a phone.</p>
+          </div>
+          <div class="panel-card">
+            <span class="num">04</span>
+            <h3>Design-system ready</h3>
+            <p>Tailwind tokens and typed components, so the motion layer scales with your product, not against it.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURE GRID (reveal + tilt) -->
+      <section id="features" class="mx-auto max-w-content px-6 py-28">
+        <h2 data-fade class="mb-16 max-w-2xl font-display text-[clamp(2rem,5vw,3.5rem)] font-700 leading-tight">
+          Every detail is a decision.
+        </h2>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article data-tilt data-fade class="feature">
+            <div class="feature__icon">✶</div>
+            <h3>Entrance choreography</h3>
+            <p>Staggered reveals that guide the eye in the order the story should be read.</p>
+          </article>
+          <article data-tilt data-fade class="feature">
+            <div class="feature__icon">⟐</div>
+            <h3>Parallax depth</h3>
+            <p>Layered motion that gives a flat screen a sense of space and physicality.</p>
+          </article>
+          <article data-tilt data-fade class="feature">
+            <div class="feature__icon">◈</div>
+            <h3>Type in motion</h3>
+            <p>Character-level reveals and kinetic headlines that make copy feel crafted.</p>
+          </article>
+          <article data-tilt data-fade class="feature">
+            <div class="feature__icon">❯</div>
+            <h3>Cursor dialogue</h3>
+            <p>Magnetic targets and hover states that respond to intent before the click.</p>
+          </article>
+          <article data-tilt data-fade class="feature">
+            <div class="feature__icon">◴</div>
+            <h3>Scrubbed timelines</h3>
+            <p>Animations tied to scroll position, so the user is always in control of the pace.</p>
+          </article>
+          <article data-tilt data-fade class="feature">
+            <div class="feature__icon">▦</div>
+            <h3>Responsive by design</h3>
+            <p>Motion that adapts — full choreography on desktop, calm and fast on mobile.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- BIG TEXT REVEAL -->
+      <section class="mx-auto max-w-content px-6 py-28">
+        <p class="font-display text-[clamp(1.8rem,5.5vw,4.2rem)] font-600 leading-[1.1]">
+          <span data-line class="reveal-line">Great motion isn't decoration.</span>
+          <span data-line class="reveal-line text-muted">It's how an interface earns</span>
+          <span data-line class="reveal-line text-muted">attention — and keeps it.</span>
+        </p>
+      </section>
+
+      <!-- CTA -->
+      <section id="contact" class="relative overflow-hidden border-t border-line py-32">
+        <div class="mesh mesh--soft" aria-hidden="true"></div>
+        <div class="relative z-10 mx-auto max-w-content px-6 text-center">
+          <h2 data-fade class="mx-auto max-w-3xl font-display text-[clamp(2.2rem,6vw,4.5rem)] font-700 leading-tight">
+            Let's make your site move.
+          </h2>
+          <p data-fade class="mx-auto mt-6 max-w-xl text-lg text-muted">
+            DM WebSoft — 10+ years, 500+ projects. We design and build motion-led sites,
+            front to back.
+          </p>
+          <div data-fade class="mt-10 flex flex-wrap items-center justify-center gap-4">
+            <a href="mailto:bhargav@dmwebsoft.com" data-magnetic class="rounded-full bg-accent px-8 py-4 font-500 text-ink transition hover:brightness-110">
+              bhargav@dmwebsoft.com
+            </a>
+            <a href="https://wa.me/919712800450" target="_blank" rel="noopener" class="rounded-full border border-line px-8 py-4 font-500 transition hover:border-white/40">
+              WhatsApp +91 97128 00450
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-line">
+      <div class="mx-auto flex max-w-content flex-col items-center justify-between gap-4 px-6 py-10 text-sm text-muted md:flex-row">
+        <p>© 2026 DM WebSoft LLP · An AI Pod by DMAI · MIT licensed</p>
+        <div class="flex gap-6">
+          <a href="https://github.com/DM-WebSoft-LLP/web-motion-kit" class="transition hover:text-white">Source</a>
+          <a href="https://www.dmwebsoft.com" class="transition hover:text-white">dmwebsoft.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

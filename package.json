@@ -1,0 +1,35 @@
+{
+  "name": "web-motion-kit",
+  "version": "0.1.0",
+  "description": "A premium, open-source web animation showcase & starter — TypeScript + Tailwind CSS + GSAP (ScrollTrigger). By DMAI, the AI studio at DM WebSoft.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "gsap",
+    "tailwindcss",
+    "typescript",
+    "vite",
+    "web-animation",
+    "scrolltrigger",
+    "motion",
+    "frontend",
+    "dmwebsoft"
+  ],
+  "author": "DM WebSoft LLP (DMAI)",
+  "license": "MIT",
+  "dependencies": {
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
